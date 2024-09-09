@@ -1,4 +1,4 @@
-# pj-teamReazemi wikiへようこそ！
+# pj-teamReasemi wikiへようこそ！
 cannon0074  
 github歴0年  
 リーダーに挑戦します。
